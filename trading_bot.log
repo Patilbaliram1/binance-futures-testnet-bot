@@ -1,0 +1,10 @@
+2026-02-13 13:47:23,535 - INFO - Placing MARKET order | BTCUSDT | BUY | qty=0.001
+2026-02-13 13:47:24,360 - INFO - MARKET order response: {}
+2026-02-13 13:49:11,264 - INFO - Placing MARKET order | BTCUSDT | BUY | qty=0.001
+2026-02-13 13:49:12,038 - INFO - MARKET order response: {}
+2026-02-13 13:53:04,466 - INFO - Placing LIMIT order | BTCUSDT | BUY | qty=0.001 | price=50000
+2026-02-13 13:53:05,828 - INFO - LIMIT order response: {}
+2026-02-13 13:59:25,835 - INFO - Placing MARKET order | BTCUSDT | BUY | qty=0.001
+2026-02-13 13:59:27,197 - INFO - MARKET order response: {}
+2026-02-13 13:59:36,684 - INFO - Placing LIMIT order | BTCUSDT | BUY | qty=0.001 | price=50000.0
+2026-02-13 13:59:37,443 - INFO - LIMIT order response: {}
